@@ -10,9 +10,9 @@ A 10-question multiple-choice Flutter & Dart quiz app with a separate `Question`
 
 <!-- Upload your screenshots to the repo root with NO spaces: question.png and results.png -->
 <p align="center">
-  <img src="Screenshot_1.png" alt="Quiz question screen" width="280" />
+  <img src="Screenshot_2.png" alt="Quiz question screen" width="280" />
   &nbsp;&nbsp;
-  <img src="Screenshot_2.png" alt="Quiz results screen" width="280" />
+  <img src="Screenshot_1.png" alt="Quiz results screen" width="280" />
 </p>
 
 ## Features
